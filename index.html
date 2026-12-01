@@ -271,6 +271,23 @@ tr:hover td{background:#faf8f5}
   .dialog-line .speaker{width:auto;text-align:left;font-size:12px;padding-top:0}
   .dialog-line .txt{font-size:13px}
   .dialog-note{margin-left:0}
+  /* ===== 移动端简约化覆盖 ===== */
+  .hero{padding:20px 14px 18px}
+  .hero::before{display:none}
+  .hero p{margin-bottom:8px}
+  .progress-ring{gap:14px;margin:4px 0 10px}
+  .card{padding:16px}
+  .lesson-header{padding:16px}
+  .lesson-header h2{font-size:17px}
+  .lesson-grid{gap:8px}
+  .lesson-card{padding:12px 14px}
+  .review-tip,.guide-box,.extra-box{padding:10px 12px;font-size:12.5px}
+  .section-title{margin:16px 0 8px;font-size:14px}
+  .para-pair{padding:10px}
+  .back{padding:6px 12px;font-size:12px;margin-bottom:10px}
+  .sec{margin-bottom:14px}
+  table{font-size:12.5px}
+  th,td{padding:8px 10px}
 }
 @media(min-width:681px){
   .mobile-header{display:none}
@@ -1543,6 +1560,54 @@ const LESSONS=[
   {t:"课后作业",type:"homework",text:"① 抄写前几课要求的话段（还没完成，本周补齐）；② 把破冰两句 + 一问一答 + 延展三问演练到脱口而出；③ 下次课正式来一次完整的见面模拟对话（先用中文捋思路，再过渡到英语）。"}
  ]
 }
+,
+{
+ id:29, date:"2026-11-30", title:"第二十九课：话题深挖 + 听歌学口语《Complicated》",
+ subtitle:"感情观两段式论述 · 平衡工作与生活的句型 · 艾薇儿歌词地道表达",
+ review:["① 复习四部曲脱稿说一遍：ice break 破冰 → 一问一答先给感受 → 延伸深挖 → 深 topic 先说感受再转折。","② 感情观金句背诵：I think it\'s very important that we trust and respect each other and have common topics. + Because… 说清两个为什么。","③ 平衡工作生活句型：I will try to finish my work as soon as possible and make time for accompanying someone.","④ 歌词表达造句：chill out / let it be / that\'s the way it is / you look like a fool to me 各造 1 句自己的话（不许照抄歌词）。","⑤ 听不懂四句每天读一遍：Sorry, can you say it again? / Speak slowly, please. / I don\'t get it. / I don\'t understand."],
+ extra:["<b>「同频」没有对应单词：</b>只能用句子堆——have the same channel（同一频道）/ have common topics（共同话题），说不清就换说法，别硬翻。","<b>as soon as possible vs as fast as I can：</b>前者=尽快，后者=尽我所能地快；加 try 更委婉：I will try to finish…","<b>make time for + doing：</b>为…腾出时间，for 后面动词加 ing——make time for accompanying someone。","<b>歌词表达要用「自己的句子」：</b>直接搬歌词人家以为你在唱歌。歌曲用最大白话，传播才广——先仿写，再活学。","<b>why the hell：</b>语气较强的「为什么非要…」，hell 带轻微粗口色彩，正式场合换 why on earth 或干脆 why do you have to…"],
+ sections:[
+  {t:"复习 · 见面四部曲 + 重口味",type:"dialog",lines:[
+   ["Mike","Could you tell me what we learned yesterday?"],
+   ["Hanna","First: open saying — he will break the ice. Then one question one answer — feeling first, then ask back. Then dig deeper. Finally, deep talk about feelings."],
+   ["Mike","Good! And what about the food word — 重口味?"],
+   ["Hanna","Do you like strong flavor food or not?"]],
+   note:"「重口味/清淡」一对：strong flavor ↔ light flavor。or not 结尾更地道：Do you like… or not?"},
+  {t:"复习 · 听不懂四句（再读一遍）",type:"dialog",lines:[
+   ["Hanna","Sorry, can you say it again?"],
+   ["Hanna","Speak slowly, please."],
+   ["Hanna","I don\'t get it."],
+   ["Hanna","I don\'t understand."]],
+   note:"这四句是保命符，见面时脱口而出比什么高级词汇都管用。"},
+  {t:"话题 ① · 感情中最重要的东西",type:"dialog",lines:[
+   ["Mike","What is the most important thing in a relationship?"],
+   ["Hanna","I think it\'s very important that we trust and respect each other and have common topics."],
+   ["Mike","Why do we need common topics?"],
+   ["Hanna","If we don\'t have common topics, I think we must not understand each other — maybe bring a lot of fights."],
+   ["Mike","Why do we need to trust and respect each other?"],
+   ["Hanna","Because trust and respect each other is the basic of a relationship — we won\'t have too much suspicion."]],
+   note:"两段式论述结构：观点（trust + respect + common topics）→ Because 说两个为什么。新词：common topic 共同话题 / basic/foundation 基础 / suspicion 猜疑。'同频' = have the same channel。"},
+  {t:"话题 ② · 如何平衡工作与生活",type:"dialog",lines:[
+   ["Mike","How do you balance your work and your personal time?"],
+   ["Hanna","I will try to finish my work as soon as possible, and make time for accompanying my family."]],
+   note:"金句拆解：try to do 尽量做 / as soon as possible 尽快 / make time for doing 腾出时间做。更口语版：finish work as fast as I can。工作不带入家庭：don\'t bring work home."},
+  {t:"听歌学口语 · Complicated（艾薇儿）",type:"list",items:[
+   "主题：别虚伪、别装——be yourself, don\'t try to be somebody else。",
+   "<b>Life is like this. That\'s the way it is.</b> 生活就这样，本来就如此。",
+   "<b>Chill out!</b> 冷静 / 放轻松；<b>What ya yelling for?</b> 你们在吵什么？（yell 大喊）",
+   "<b>Lay back.</b> 放平心态；<b>It\'s all been done before.</b> 这事以前都发生过了。",
+   "<b>If you could only let it be, you would see.</b> 要是你能顺其自然，你会明白（let it be ≠ let it go：前者随它去，后者放下它）。",
+   "<b>I like you the way you are.</b> 我喜欢你真实的样子。",
+   "<b>You\'re watching your back — you can\'t relax.</b> 你处处提防，没法放松（watch your back 小心背后）。",
+   "<b>You tryna be cool, you look like a fool to me.</b> 你装酷，在我看来像个傻瓜（tryna = trying to 口语连读）。",
+   "<b>Why the hell you have to go and make things so complicated?</b> 你为什么非要把事情搞得这么复杂？（make things + adj. 把事情弄得…）"]},
+  {t:"实战 · 用歌词表达说感情观",type:"dialog",lines:[
+   ["Hanna","Life is like this. I think a good partner is very important — they must trust and respect and have common topics. That\'s the way it is. If they have a fight, I hope they chill out. And if they could only let it be, they will put down a lot of complicated things and they will see. I like them the way they are — if they tryna be somebody else, they look like a fool to each other."]],
+   note:"把歌词表达「焊」进自己的话题里，才是真学会。Mike 点评：编不下去没关系，明天捋清楚——先保证每句都是自己的话。"},
+  {t:"课后作业",type:"homework",text:"① 从歌词挑 4 个表达（chill out / let it be / that\'s the way it is / look like a fool to me）各造 1 句自己的话，不许照抄歌词；② 感情观两段式（观点 + 两个 Because）脱稿说一遍并录音；③ 平衡工作生活金句背熟；④ 听不懂四句每天读一遍。"}
+ ]
+}
+
 
 ];
 
@@ -1552,6 +1617,27 @@ const LESSONS=[
 
 
 const WORDS=[
+/* ---- Lesson 29 新词 ---- */
+{w:"strong flavor",p:"/strɒŋ ˈfleɪvə/",pos:"n.",m:"重口味",e:"Do you like strong flavor food or not?",em:"你喜不喜欢重口味食物？",cat:"课堂"},
+{w:"light flavor",p:"/laɪt ˈfleɪvə/",pos:"n.",m:"清淡口味",e:"I prefer light flavor food.",em:"我更喜欢清淡的。",cat:"课堂"},
+{w:"common topic",p:"/ˈkɒmən ˈtɒpɪk/",pos:"n.",m:"共同话题",e:"We trust and respect each other and have common topics.",em:"我们互相信任尊重，还有共同话题。",cat:"课堂"},
+{w:"channel",p:"/ˈtʃænl/",pos:"n.",m:"频道",e:"I want to find someone on the same channel.",em:"我想找一个同频道的人。",cat:"课堂"},
+{w:"balance",p:"/ˈbæləns/",pos:"v./n.",m:"平衡",e:"How do you balance work and personal time?",em:"你如何平衡工作和个人时间？",cat:"课堂"},
+{w:"as soon as possible",p:"/æz suːn æz ˈpɒsəbl/",pos:"phr.",m:"尽快",e:"I will try to finish my work as soon as possible.",em:"我会尽快完成工作。",cat:"课堂"},
+{w:"make time for",p:"/meɪk taɪm fɔː/",pos:"phr.",m:"为…腾出时间",e:"I make time for accompanying my family.",em:"我腾出时间陪伴家人。",cat:"课堂"},
+{w:"accompany",p:"/əˈkʌmpəni/",pos:"v.",m:"陪伴",e:"She accompanies me everywhere.",em:"她到哪都陪着我。",cat:"课堂"},
+{w:"basic",p:"/ˈbeɪsɪk/",pos:"n./adj.",m:"基础（的）",e:"Trust and respect are the basic of a relationship.",em:"信任和尊重是感情的基础。",cat:"课堂"},
+{w:"foundation",p:"/faʊnˈdeɪʃn/",pos:"n.",m:"基础；地基",e:"Respect is the foundation of a good relationship.",em:"尊重是良好感情的基础。",cat:"课堂"},
+{w:"suspicion",p:"/səˈspɪʃn/",pos:"n.",m:"猜疑",e:"Without trust there is too much suspicion.",em:"没有信任就会有太多猜疑。",cat:"课堂"},
+{w:"complicated",p:"/ˈkɒmplɪkeɪtɪd/",pos:"adj.",m:"复杂的",e:"Why do you make things so complicated?",em:"你为什么把事情搞得这么复杂？",cat:"课堂"},
+{w:"chill out",p:"/tʃɪl aʊt/",pos:"phr.",m:"冷静；放轻松",e:"Chill out — it's all been done before.",em:"放轻松，这事以前都有过了。",cat:"课堂"},
+{w:"yell",p:"/jel/",pos:"v.",m:"大喊大叫",e:"What are you yelling for?",em:"你们在吵什么？",cat:"课堂"},
+{w:"lay back",p:"/leɪ bæk/",pos:"phr.",m:"放平心态",e:"Just lay back and enjoy the music.",em:"放平心态享受音乐就好。",cat:"课堂"},
+{w:"let it be",p:"/let ɪt biː/",pos:"phr.",m:"顺其自然",e:"If you could only let it be, you would see.",em:"要是你能顺其自然，你就会明白。",cat:"课堂"},
+{w:"fool",p:"/fuːl/",pos:"n.",m:"傻瓜",e:"You look like a fool to me.",em:"在我看来你像个傻瓜。",cat:"课堂"},
+{w:"tryna",p:"/ˈtraɪnə/",pos:"口语",m:"trying to 的连读",e:"You tryna be cool.",em:"你（在）装酷。",cat:"课堂"},
+{w:"watch your back",p:"/wɒtʃ jɔː bæk/",pos:"phr.",m:"小心提防",e:"Face strangers online — we must watch our back.",em:"面对网友我们要多留个心眼。",cat:"课堂"},
+{w:"make things + adj.",p:"/meɪk θɪŋz/",pos:"phr.",m:"把事情弄得…",e:"Why make things so complicated?",em:"为什么把事情搞得这么复杂？",cat:"课堂"},
 {w:"warm",p:"/wɔːm/",pos:"adj.",m:"温暖的；暖和的",e:"Is it warm in Shenzhen now?",em:"深圳现在暖和吗？",cat:"课堂"},
 {w:"weather forecast",p:"/ˈweðə ˈfɔːkɑːst/",pos:"n.",m:"天气预报",e:"The weather forecast says it will get hotter.",em:"天气预报说会更热。",cat:"课堂"},
 {w:"average",p:"/ˈævərɪdʒ/",pos:"adj.",m:"平均的",e:"The average salary in Guangzhou is lower.",em:"广州的平均薪资更低。",cat:"课堂"},
